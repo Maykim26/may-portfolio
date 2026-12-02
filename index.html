@@ -2,10 +2,10 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="googlebot" content="noindex, nofollow">
-<meta name="description" content="운영하면서 보이는 문제를 직접 찾아서 개선하는 프론트엔드 개발자 김명희의 포트폴리오">
+<meta name="description" content="사용자 문제를 찾아 기획하고, 직접 디자인하고 만들어 숫자로 검증하는 웹 퍼블리셔 김명희의 포트폴리오">
 <meta property="og:type" content="website">
 <meta property="og:title" content="김명희 포트폴리오">
-<meta property="og:description" content="운영하면서 보이는 문제를 직접 찾아서 개선하는 프론트엔드 개발자 김명희의 포트폴리오">
+<meta property="og:description" content="사용자 문제를 찾아 기획하고, 직접 디자인하고 만들어 숫자로 검증하는 웹 퍼블리셔 김명희의 포트폴리오">
 <meta property="og:url" content="https://maykim26.github.io/may-portfolio/">
 <meta property="og:image" content="https://maykim26.github.io/may-portfolio/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -130,10 +130,10 @@ p{margin:0}
 .sw{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 6px;background:var(--bg)}
 .sw i{width:12px;height:12px;border-radius:3px}
 .diffhead{display:grid;gap:4px;margin-left:calc(-1 * max(20px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(20px,env(safe-area-inset-right,0px)))}
-.hl{display:grid;grid-template-columns:clamp(36px,6vw,64px) clamp(28px,4vw,48px) minmax(0,1fr);align-items:center;min-height:clamp(64px,10vw,128px)}
+.hl{display:grid;grid-template-columns:clamp(36px,6vw,64px) clamp(28px,4vw,48px) minmax(0,1fr);align-items:center;min-height:clamp(60px,8.4vw,104px)}
 .hl u{text-decoration:none;font-family:var(--mono);font-size:12px;color:var(--mute);text-align:right;padding-right:8px}
 .hl i{font-style:normal;font-family:var(--mono);font-size:clamp(18px,2.4vw,30px);text-align:center;font-weight:500}
-.hl .t{position:relative;font-weight:700;font-size:clamp(32px,5.4vw,80px);letter-spacing:-.065em;line-height:1.06;padding-block:4px;min-width:0}
+.hl .t{position:relative;font-weight:700;font-size:clamp(30px,4.5vw,64px);letter-spacing:-.055em;line-height:1.1;padding-block:4px;min-width:0}
 .hl.del{background:var(--delbg);color:var(--del)}
 .hl.del .t{font-weight:500}
 .hl.del .t s{text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 58%;background-size:0 .06em;transition:background-size .9s cubic-bezier(.6,0,.2,1) .4s}
@@ -192,11 +192,11 @@ p{margin:0}
 
 /* ---------- three strengths ---------- */
 .s3{display:grid;border-top:1px solid var(--line)}
-.s3 .r{display:grid;grid-template-columns:60px 200px minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:start;padding:30px 0;border-bottom:1px solid var(--line);position:relative}
+.s3 .r{display:grid;grid-template-columns:48px 190px minmax(0,1fr) minmax(0,1.35fr);gap:20px;align-items:start;padding:26px 0;border-bottom:1px solid var(--line);position:relative}
 .s3 .r::before{content:"";position:absolute;inset:0;background:var(--addbg);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:-1}
 .s3 .r:hover::before{transform:scaleX(1)}
 .s3 u{text-decoration:none;font-family:var(--mono);font-size:12px;color:var(--mute);padding-top:12px}
-.s3 .v{font-size:clamp(28px,3.2vw,38px);font-weight:700;letter-spacing:-.06em;line-height:1.15}
+.s3 .v{font-size:clamp(24px,2.5vw,30px);font-weight:700;letter-spacing:-.05em;line-height:1.2;padding-top:2px}
 .s3 .v a{display:block;font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:0;color:var(--pick);margin-top:8px}
 .s3 .c{font-size:17px;font-weight:600;letter-spacing:-.03em;line-height:1.55;padding-top:6px}
 .facts{display:grid;grid-template-columns:72px 1fr;font-size:14.5px;line-height:2;border-top:1px solid var(--line);padding-top:14px}
@@ -373,12 +373,12 @@ td.pc{font-family:var(--mono);font-size:13px}
 
 
 /* ---------- interactions v2 ---------- */
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12.5%);opacity:.55;transform:scaleY(0);transform-origin:top;transition:transform 1.3s cubic-bezier(.6,0,.2,1) .1s}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12.5%);opacity:.28;transform:scaleY(0);transform-origin:top;transition:transform 1.3s cubic-bezier(.6,0,.2,1) .1s}
 .hero.go::before{transform:none}
 .hl.ctx .t{opacity:0;transform:translateY(18%);filter:blur(8px);transition:opacity .8s 1.9s,transform .8s cubic-bezier(.2,.7,.2,1) 1.9s,filter .8s 1.9s}
 .hero.go .hl.ctx .t{opacity:1;transform:none;filter:none}
 @keyframes wander{0%,100%{transform:translate(0,0)}35%{transform:translate(-46px,22px)}70%{transform:translate(12px,38px)}}
-.hero.go .sel .who{animation:wander 7s ease-in-out 3.2s infinite}
+
 h2 .w{display:inline-block;transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1),filter .7s}
 h2.pre2 .w{opacity:0;transform:translateY(45%);filter:blur(8px)}
 .im .open{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--fill);color:#fff;font-size:14px;font-weight:600;transform:translateY(101%);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
@@ -433,7 +433,7 @@ h2.pre2 .w{opacity:0;transform:translateY(45%);filter:blur(8px)}
 .vp img{display:block;width:100%;height:auto}
 .ub .go{font-size:11.5px;font-weight:600;color:var(--pick);white-space:nowrap;padding:2px 4px;border-radius:4px;transition:background .2s}.ub .go:hover{background:var(--pickbg)}
 .sp{position:absolute;left:0;top:34px;height:2px;width:0;background:var(--pick);z-index:2}
-.fr .hint{position:absolute;right:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:4px;background:var(--ink);color:var(--bg);font-size:11.5px;font-weight:600;padding:5px 10px 5px 7px;border-radius:999px;pointer-events:none;transition:opacity .4s,transform .4s;animation:nudge 1.8s ease-in-out infinite}
+.fr .hint{position:absolute;right:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:4px;background:var(--ink);color:var(--bg);font-size:11.5px;font-weight:600;padding:5px 10px 5px 7px;border-radius:999px;pointer-events:none;transition:opacity .4s,transform .4s;animation:nudge 1.8s ease-in-out 3}
 .fr .hint svg{width:13px;height:13px}
 .fr.sc .hint{opacity:0;transform:translateY(8px)}
 @keyframes nudge{50%{translate:0 4px}}
@@ -620,6 +620,26 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
   h2.pre2 .w,.hl.ctx .t,.dr2.pre{opacity:1;transform:none;filter:none}
   .hl.add{clip-path:none}.hero::before{transform:none}
 }
+.flow.f4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.flow.f4{grid-template-columns:repeat(2,minmax(0,1fr))}.flow.f4 li:last-child{grid-column:auto}}
+.rn{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;margin-top:clamp(36px,4.5vw,56px);padding-top:clamp(28px,3.5vw,40px);border-top:1px solid var(--line)}
+.shot{background:var(--chrome);border-radius:14px;padding:22px 22px 22px 26px}
+.shot .ph{position:relative;border-radius:10px;box-shadow:0 0 0 1px var(--line),0 18px 40px -24px rgba(20,24,40,.35);background:#fff}
+.shot img{display:block;width:100%;height:auto;border-radius:10px}
+.shot b,.callo li::before{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--fillc);color:#fff;font-family:var(--mono);font-size:12px;font-weight:600}
+.shot b{position:absolute;left:-12px;box-shadow:0 0 0 3px var(--chrome)}
+.callo{list-style:none;margin:0;padding:0;display:grid;gap:16px;counter-reset:c}
+.callo li{position:relative;padding-left:38px;font-size:15.5px;line-height:1.7;color:var(--sub)}
+.callo li::before{counter-increment:c;content:counter(c);position:absolute;left:0;top:2px}
+.callo li b{display:block;color:var(--ink);font-size:16.5px}
+@media (max-width:760px){.rn{grid-template-columns:minmax(0,1fr)}.shot{max-width:320px}}
+.aisp{border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14.5px}
+.aisp>div{display:grid;grid-template-columns:1fr 1fr}
+.aisp>div>span{padding:11px 14px;border-top:1px solid var(--line);line-height:1.55;color:var(--sub)}
+.aisp>div>span+span{border-left:1px solid var(--line);color:var(--ink);font-weight:600;background:var(--pickbg)}
+.aisp .h>span{border-top:0;font-size:13px;font-weight:600;background:var(--chrome);color:var(--mute)}
+.aisp .h>span+span{background:var(--addbg);color:var(--add)}
+@media (max-width:640px){.aisp>div{grid-template-columns:1fr}.aisp>div>span+span{border-left:0}}
 </style>
 </head><body><script>(function(){var t=null;try{t=localStorage.getItem('may-theme')}catch(e){}document.documentElement.setAttribute('data-theme',t||'light')})();</script>
 
@@ -638,7 +658,7 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
   <aside class="side" id="side" aria-label="탐색기">
     <p class="sh">탐색기</p>
     <div class="tree" id="tree"></div>
-    <div class="me"><b>김명희</b>프론트엔드 개발자<br>웹 퍼블리싱 기반, 2년 8개월<br><a href="#career">연락처 보기</a></div>
+    <div class="me"><b>김명희</b>웹 퍼블리셔, 2년 8개월<br>기획, 디자인, 구현, 검증<br><a href="#career">연락처 보기</a></div>
   </aside>
   <div class="scrim" id="scrim"></div>
 
@@ -647,20 +667,15 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
     <div class="doc"><div class="inner">
 
 <section class="sec hero" id="readme" data-file="README.md" data-stat="−1|+1" data-msg="변경 1건">
-  <div class="meta"><span>프론트엔드 개발자 김명희는</span></div>
-  <div class="diffhead" aria-label="시키는 일만 하는, 에서 직접 찾아서 개선하는, 으로 바꾼 프론트엔드 개발자">
-    <div class="hl del" aria-hidden="true"><u>1</u><i>−</i><span class="t"><s>시키는 일만 하는</s></span></div>
-    <div class="hl add" aria-hidden="true"><u>1</u><i>+</i><span class="t"><span class="sel">직접 찾아서 개선하는<span class="bx"><b></b><b></b><b></b><b></b><span class="sz" id="sz">W 1024 × H 128</span><span class="who">명희</span></span></span><span class="caret"></span></span></div>
-    <div class="hl ctx" aria-hidden="true"><u>2</u><i></i><span class="t">프론트엔드 개발자</span></div>
+  <div class="meta"><span>웹 퍼블리셔 김명희는</span></div>
+  <div class="diffhead" aria-label="화면만 만드는, 에서 기획부터 검증까지 하는, 으로 바꾼 웹 퍼블리셔">
+    <div class="hl del" aria-hidden="true"><u>1</u><i>−</i><span class="t"><s>화면만 만드는</s></span></div>
+    <div class="hl add" aria-hidden="true"><u>1</u><i>+</i><span class="t"><span class="sel">기획부터 검증까지 하는<span class="bx"><b></b><b></b><b></b><b></b><span class="sz" id="sz">W 1024 × H 128</span><span class="who">명희</span></span></span><span class="caret"></span></span></div>
+    <div class="hl ctx" aria-hidden="true"><u>2</u><i></i><span class="t">웹 퍼블리셔</span></div>
   </div>
-  <div class="chips" id="chips" aria-hidden="true">
-    <span class="chip float" data-to="fixes" style="right:3%;top:14%">개선하고<sup>7</sup></span>
-    <span class="chip alt float" data-to="experiment" style="right:15%;top:31%;animation-delay:-2s">넓히고<sup>40</sup></span>
-    <span class="chip out float" data-to="lina" style="right:5%;top:47%;animation-delay:-4s">만듭니다<sup>16</sup></span>
-  </div>
-  <div class="below">
+    <div class="below">
     <div>
-      <p class="lead">보험사와 맥주 브랜드의 웹사이트를 2년 8개월 동안 만들고 운영했습니다.<br class="br"> 운영하다 보이는 문제를 직접 찾아 고치고, 숫자와 검수로 확인합니다.</p>
+      <p class="lead">금융(보험)과 대형 브랜드 사이트를 2년 8개월 동안 기획하고, 만들고, 운영했습니다.<br class="br"> 사용자가 막히는 지점을 찾아 다시 설계하고, AI와 함께 만들어 숫자로 확인합니다.</p>
       <form class="ask" id="ask" style="margin-top:26px" autocomplete="off">
         <label for="askIn" class="mono" style="font-size:12px;color:var(--pick);white-space:nowrap">질문</label>
         <input id="askIn" placeholder="궁금한 걸 물어보세요. 예: 이름, 연락처, 경력, 강점">
@@ -672,42 +687,131 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
     <div class="code rv" aria-label="소개 코드">
       <div class="bar"><em>TS</em>maykim.ts</div>
 <pre><span class="ln">1</span><span class="k">const</span> <span class="p">maykim</span> = {
-<span class="ln">2</span>  role: <span class="s">'프론트엔드 개발자'</span>,
+<span class="ln">2</span>  role: <span class="s">'웹 퍼블리셔'</span>,
 <span class="ln">3</span>  career: <span class="s">'2년 8개월'</span>,
 <span class="ln">4</span>  now: <span class="s">'라이나생명 디지털세일즈팀'</span>,
-<span class="ln">5</span>  built: <span class="p">16</span>,  <span class="c">// 금융 랜딩, 브랜드 사이트</span>
-<span class="ln">6</span>  improved: <span class="p">7</span>, <span class="c">// 직접 찾은 개선</span>
+<span class="ln">5</span>  conversion: <span class="s">'+220%'</span>, <span class="c">// 직접 기획한 리뉴얼</span>
+<span class="ln">6</span>  built: <span class="p">16</span>,  <span class="c">// 금융 랜딩, 브랜드 사이트</span>
 <span class="ln">7</span>  tests: <span class="p">40</span>,  <span class="c">// A/B 테스트</span>
-<span class="ln">8</span>  stack: [<span class="s">'JS'</span>, <span class="s">'SCSS'</span>, <span class="s">'JSP'</span>, <span class="s">'Vue'</span>, <span class="s">'Playwright'</span>],
+<span class="ln">8</span>  stack: [<span class="s">'Figma'</span>, <span class="s">'JS'</span>, <span class="s">'SCSS'</span>, <span class="s">'AI agent'</span>, <span class="s">'Playwright'</span>],
 <span class="ln">9</span>};</pre>
     </div>
   </div>
 </section>
 
-<section class="sec" id="about" data-file="소개.md" data-msg="강점 3">
+<section class="sec" id="about" data-file="소개.md" data-msg="일하는 방식 4">
   <div class="two">
-    <div class="rv"><div class="kick"><p><b>소개</b></p></div><h2>시키는 일만 하지 않고,<br class="br"> 직접 찾아서 개선합니다</h2>
-      <p class="lead">웹 퍼블리셔로 시작해 2년 8개월째 화면을 만들고 있습니다.<br class="br"> 지금은 라이나생명에서 보험 상품 페이지와 광고 랜딩을, 그 전에는 미래피엠피에서 OB맥주 계열 브랜드 사이트를 만들었습니다.</p>
-      <div class="chn" role="img" aria-label="다이렉트몰, 텔레마케팅몰, 홈페이지 세 채널에 같은 기능을 공통 코드 하나로 넣습니다">
-        <ul><li>다이렉트몰<span>JSP</span></li><li>텔레마케팅몰</li><li>홈페이지<span>Vue, CMS</span></li></ul>
-        <svg viewBox="0 0 40 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20C22 20 18 60 40 60M0 60H40M0 100C22 100 18 60 40 60" vector-effect="non-scaling-stroke"/></svg>
-        <div class="one">공통 코드 하나<small>만드는 방식이 다른 세 채널에 같은 기능을 넣습니다</small></div>
+    <div class="rv"><div class="kick"><p><b>소개</b></p></div><h2>사용자 문제를 찾아 기획하고,<br class="br"> 직접 디자인하고 만들어 숫자로 검증합니다</h2>
+      <p class="lead">웹 퍼블리셔로 시작해 2년 8개월 동안 금융(보험)과 대형 브랜드 사이트를 만들었습니다.<br class="br"> 지금은 라이나생명에서 화면 구현을 넘어 서비스 기획, 디자인, 실험까지 맡고 있고, AI 코딩 에이전트와 자동 테스트를 실무에 쓰고 있습니다.</p>
+      <div class="chn" role="img" aria-label="텔레마케팅몰과 홈페이지 두 채널에 같은 기능을 공통 코드 하나로 넣습니다">
+        <ul><li>텔레마케팅몰<span>JSP</span></li><li>홈페이지<span>Vue, CMS</span></li></ul>
+        <svg viewBox="0 0 40 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C22 30 18 60 40 60M0 90C22 90 18 60 40 60" vector-effect="non-scaling-stroke"/></svg>
+        <div class="one">공통 코드 하나<small>만드는 방식이 다른 두 채널에 같은 기능을 넣습니다</small></div>
       </div></div>
-    <dl class="facts rv d1" style="margin-top:58px"><dt>경력</dt><dd>2년 8개월</dd><dt>지금</dt><dd>라이나생명 디지털세일즈팀</dd><dt>이전</dt><dd>미래피엠피, 비디</dd><dt>학업</dt><dd>한양사이버대학교 응용소프트웨어공학과</dd><dt>주력</dt><dd>JavaScript, HTML5, CSS3, SCSS</dd></dl>
+    <dl class="facts rv d1" style="margin-top:58px"><dt>경력</dt><dd>2년 8개월</dd><dt>지금</dt><dd>라이나생명 디지털세일즈팀</dd><dt>이전</dt><dd>미래피엠피, 비디</dd><dt>학업</dt><dd>한양사이버대학교 응용소프트웨어공학과</dd><dt>구현</dt><dd>JavaScript, HTML5, CSS3, SCSS</dd><dt>디자인</dt><dd>Figma, Photoshop, Illustrator</dd><dt>AI</dt><dd>AI 코딩 에이전트, Playwright</dd></dl>
   </div>
   <div class="s3" style="margin-top:clamp(40px,5vw,64px)">
-    <div class="r rv"><u>1</u><div class="v">개선합니다<a href="#fixes">요약.diff</a></div><p class="c">직접 찾아서 제안하고, 개선한 뒤에는 숫자로 확인합니다.</p>
-      <ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>직접 찾아서 실행한 개선 7건</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>심의번호 관리 7.5시간에서 22분</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>AI 검색 언급률 18.2%에서 31.4%</li></ul></div>
-    <div class="r rv"><u>2</u><div class="v">넓힙니다<a href="#experiment">실험.json</a></div><p class="c">처음 해 보는 도구와 역할도 배워서 제 일로 만듭니다.</p>
-      <ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>A/B 테스트 약 40건, 소재 발굴부터 결과 해석까지</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>운영 랜딩 84개 전수 검수 도구 제작</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>JSP, Vue와 CMS, PHP, Drupal. 환경이 바뀌어도 구조부터 읽음</li></ul></div>
-    <div class="r rv"><u>3</u><div class="v">만듭니다<a href="#lina">랜딩.html</a></div><p class="c">설계부터 런칭까지 끝까지 맡습니다.</p>
-      <ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>OB맥주 공식 홈페이지 전 페이지 구축, 롤백 없이 런칭</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>브랜드 사이트와 캠페인 12건, 11건은 퍼블리싱 100%</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>라이나생명 광고 랜딩 기능 4건</li></ul></div>
+    <div class="r rv"><u>1</u><div class="v">기획합니다<a href="#renewal">보험료확인.diff</a></div><p class="c">사용자가 막히는 지점을 찾아 흐름부터 다시 설계합니다.</p>
+      <ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>모바일 보험료 확인 서비스를 2단계 흐름으로 재기획, 전환율 220% 상승</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>보험료 인상 안내 메시지: 형태 4가지 시안, 톤 3회 조정, 최종 2안</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>실험 결과를 읽고 후속 실험을 제안</li></ul></div>
+    <div class="r rv"><u>2</u><div class="v">만듭니다<a href="#lina">랜딩.html</a></div><p class="c">Figma 시안부터 구현, 런칭까지 직접 맡습니다.</p>
+      <ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>OB맥주 공식 홈페이지 전 페이지 구축, 롤백 없이 런칭</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>모바일 반응형 체계를 clamp()와 rem 기반으로 재설계, 폴더블 기기 대응</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>GSAP 스크롤 모션, SVG 인터랙션, 브랜드 사이트와 캠페인 12건</li></ul></div>
+    <div class="r rv"><u>3</u><div class="v">AI와 일합니다<a href="#aiwork">AI작업.md</a></div><p class="c">맡길 일과 직접 판단할 일을 나누고, 결과는 끝까지 검증합니다.</p>
+      <ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>AI 코딩 에이전트로 Figma 시안을 코드로, 사내 규칙은 지침으로 정리</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>반복 절차를 AI 스킬로 만들어 재사용</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>Playwright 자동 테스트로 운영 랜딩 84개 전수 점검</li></ul></div>
+    <div class="r rv"><u>4</u><div class="v">검증합니다<a href="#experiment">실험.json</a></div><p class="c">만든 뒤에는 숫자로 확인하고, 다음 개선으로 잇습니다.</p>
+      <ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>A/B 테스트 약 40건, 소재 발굴부터 결과 해석까지</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>AI 검색 언급률 18.2%에서 31.4%, SEO 83점에서 92점</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>심의번호 관리 7.5시간에서 22분</li></ul></div>
+  </div>
+</section>
+
+<section class="sec" id="renewal" data-file="보험료확인.diff" data-dir="라이나생명" data-stat="−3|+5" data-msg="전환율 220% 상승">
+  <div class="rv"><div class="kick"><p><b>모바일 보험료 확인 서비스 리뉴얼</b>라이나생명, 기획부터 실험까지 직접</p><em>기간 비교 테스트 결과</em></div>
+  <h2>한 화면에 나열만 되던 조회 화면을,<br class="br"> 2단계 흐름으로 다시 기획해 전환율을 220% 올렸습니다</h2></div>
+  <div class="two">
+    <div class="rv">
+      <div class="pts">
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>문제.</b>보장 목록과 입력 폼이 한 화면에 나열만 되어, 왜 보장을 골라야 하는지와 몇 개를 골랐는지 알 수 없었습니다. 입력 오류도 알림창으로만 떠서 어느 칸이 틀렸는지 보이지 않았습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>한 번에 하나만.</b>'보장 고르기, 정보 입력' 2단계로 나눠 각 단계에서 할 일을 분명하게 했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>고를 이유와 진행 상황.</b>보장마다 통계 근거를 붙이고, 선택 개수와 선택 칩으로 지금 어디까지 골랐는지 실시간으로 보여 줍니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>입력 부담 축소.</b>입력 자릿수를 줄이고, 다음 칸으로 자동 이동하고, 틀린 칸은 그 자리에 표시하고 해당 칸으로 스크롤합니다.</p></div>
+      </div>
+      <details class="fold"><summary><svg class="ic" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg><span class="op">3줄 더 보기</span><span class="cl">접기</span></summary>
+      <div class="pts">
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>상태가 보이는 버튼.</b>선택 전에는 비활성 상태와 안내 문구를, 선택 후에는 행동 문구를 보여 줍니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>개발 배포 없이.</b>기존 프론트엔드(Vue) 연동 규격은 그대로 두고 화면 영역(HTML, CSS, JS)만 교체했습니다. 색, 높이, 라운드는 CSS 변수로 토큰화하고 키보드 조작과 ARIA 상태도 반영했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>실험도 직접 설계.</b>기간을 나눠 비교하는 테스트를 설계하고, 유입 랜딩에 맞춰 보장을 미리 선택해 상품 페이지와 흐름을 연결했습니다.</p></div>
+      </div></details>
+    </div>
+    <div class="rv d1">
+      <p class="pt">리뉴얼 전후 흐름</p>
+      <div class="stp watch"><div class="del"><i>−</i>보장 목록과 입력 폼을 한 화면에 나열</div><div class="del"><i>−</i>오류는 알림창으로만 안내</div><div class="del"><i>−</i>문구가 고정된 버튼</div><div class="add"><i>+</i>1단계 보장 고르기: 통계 근거, 실시간 선택 수</div><div class="add"><i>+</i>2단계 정보 입력: 선택 칩, 칸별 오류 표시</div><div class="add"><i>+</i>상태에 따라 바뀌는 버튼</div></div>
+      <div class="big"><div class="o"><i>−</i>리뉴얼 전</div><div class="n"><span><i>+</i> <span class="count" data-to="220">220</span>%</span><small>전환율 상승</small></div></div>
+      <p class="cap" style="margin-top:8px">기간 비교 테스트로 확인한 결과입니다. 역할: 기획, 디자인, 구현, 실험 설계, 운영.</p>
+    </div>
+  </div>
+  <div class="rn rv">
+    <div class="shot"><div class="ph"><img src="img/f_easy.jpg" alt="리뉴얼한 모바일 보험료 확인 화면. 1단계에서 보장을 고르고 2단계에서 정보를 입력합니다" loading="lazy" width="750" height="1624"><b style="top:10.1%">1</b><b style="top:23.7%">2</b><b style="top:37.9%">3</b><b style="top:92%">4</b></div></div>
+    <div>
+      <p class="pt">화면에서 보이는 설계 의도</p>
+      <ol class="callo">
+        <li><b>단계 표시</b>지금 몇 단계인지, 얼마나 걸리는지 먼저 알려 줍니다.</li>
+        <li><b>실시간 선택 수</b>몇 개를 골랐는지 고를 때마다 바로 보입니다.</li>
+        <li><b>고를 이유</b>보장마다 통계 근거를 한 줄씩 붙여 왜 필요한지 판단할 수 있게 했습니다.</li>
+        <li><b>상태가 보이는 버튼</b>고르기 전에는 할 일을 안내하고, 고른 뒤에는 행동 문구로 바뀝니다.</li>
+      </ol>
+      <p class="cap" style="margin-top:18px">실제 운영 중인 화면입니다. 서비스 이름은 가렸습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="notice" data-file="안내메시지.md" data-dir="라이나생명" data-msg="시안 4종, 최종 2안">
+  <div class="rv"><div class="kick"><p><b>보험료 인상 안내 메시지 기획</b>라이나생명, 기획과 시안 디자인</p><em>조사, 시안, 의견 수렴까지</em></div>
+  <h2>보험료 인상을 어떻게 알릴지,<br class="br"> 형태 네 가지와 톤 세 번을 거쳐 두 안으로 좁혔습니다</h2></div>
+  <div class="two">
+    <div class="rv">
+      <div class="pts">
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>레퍼런스부터.</b>다른 보험사와 커머스가 가격 변동을 어떻게 알리는지 먼저 모아 비교했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>형태 네 가지.</b>팝업, 상단 띠, 입력창 안내, 이탈 시트로 시안을 만들어 어디에서 알릴지 비교했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>톤을 세 번 조정.</b>강한 경고는 불안을 주고 단순 안내는 눈에 띄지 않아, 사실만 분명하게 전하는 중간 톤으로 정했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>바로 적용할 수 있게.</b>이해관계자에게 의견을 받아 두 안으로 좁히고, 개정이 확정되면 바로 적용할 수 있는 절차까지 정리했습니다.</p></div>
+      </div>
+    </div>
+    <div class="rv d1">
+      <p class="pt">진행 과정</p>
+      <ol class="flow f4"><li>레퍼런스 조사<small>보험사, 커머스</small></li><li>형태 4가지<small>시안 10장 이상</small></li><li>톤 3회 조정<small>의견 반영</small></li><li>최종 2안<small>적용 절차 정리</small></li></ol>
+      <p class="pt" style="margin-top:26px">톤과 최종안</p>
+      <div class="stp sm watch"><div class="del"><i>−</i>강한 경고: 불안을 줌</div><div class="del"><i>−</i>단순 안내: 눈에 띄지 않음</div><div class="add"><i>+</i>중간 톤: 사실만 분명하게</div><div class="add"><i>+</i>1안. 히어로에 칩으로 자연스럽게</div><div class="add"><i>+</i>2안. 보험료 계산 결과 화면에서만 안내</div></div>
+      <p class="cap" style="margin-top:10px">시안은 AI로 Figma에 여러 장 만들어 비교했고, 톤과 최종안은 직접 정했습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="aiwork" data-file="AI작업.md" data-dir="라이나생명" data-msg="AI와 사람의 역할">
+  <div class="rv"><div class="kick"><p><b>AI와 함께 만드는 제작, 검수 방식</b>라이나생명, 작업 흐름 직접 설계</p><em>AI가 만든 결과는 그대로 쓰지 않습니다</em></div>
+  <h2>AI에게 맡길 일과 직접 판단할 일을 나눠,<br class="br"> 만드는 속도와 검수 범위를 함께 넓혔습니다</h2></div>
+  <div class="two">
+    <div class="rv">
+      <div class="pts">
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>디자인에서 코드로.</b>AI 코딩 에이전트가 Figma 시안에서 에셋 추출, 코드 생성, 사내 규칙 적용까지 처리하도록 지침을 만들었습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>스킬로 재사용.</b>통이미지를 마크업으로 바꾸는 절차를 AI 스킬로 만들어 여러 상품에 같은 품질로 적용했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>끝까지 돌려 보는 테스트.</b>Playwright로 입력, 동의, 보험료 계산 결과까지 고객 흐름 전체를 조건별로 반복 실행합니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>실제로 찾은 것.</b>특정 출생연도 자녀의 나이 계산 오류를 발견하고 원인 코드를 특정해 수정안을 냈습니다.</p></div>
+      </div>
+    </div>
+    <div class="rv d1">
+      <div class="aisp watch"><div class="h"><span>AI에게 맡긴 것</span><span>직접 판단하고 만든 것</span></div>
+        <div><span>시안을 바탕으로 코드 초안 생성</span><span>단위, 최대 폭, 요소 크기, 클래스 구조 등 규칙 정의</span></div>
+        <div><span>문서 없는 레거시 스크립트를 읽고 흐름 요약</span><span>공통 모듈 영향 범위 판단, 페이지 단위 보정 결정</span></div>
+        <div><span>테스트 시나리오 반복 실행, 스크린샷 생성</span><span>검수 기준 설정(실제 보험료 계산까지), 결과 해석</span></div>
+        <div><span>시안 대안 10장 이상 생성</span><span>톤과 형태 선택, 최종안 결정</span></div>
+      </div>
+      <div class="res" style="margin-top:14px"><p>운영 랜딩 검수</p><span class="o"><i>−</i>일부만</span><span class="n"><i>+</i>84개 전부</span></div>
+      <div class="res"><p>AI 검색 답변 노출</p><span class="o"><i>−</i>통이미지</span><span class="n"><i>+</i>1.6~1.7배</span></div>
+    </div>
   </div>
 </section>
 
 <section class="sec" id="fixes" data-file="요약.diff" data-dir="라이나생명" data-stat="−10|+10" data-msg="10줄 변경">
   <div class="rv"><div class="kick"><p><b>개선한 것들</b>라이나생명 디지털세일즈팀, 2026.04 ~ 현재</p><em>회색 막대가 전, 보랏빛 막대가 후</em></div>
-  <h2>시킨 일이 아니었던 일곱 건을,<br class="br"> 직접 찾아서 제안하고 개선했습니다</h2></div>
+  <h2>직접 찾아서 제안하고 개선한 일을,<br class="br"> 전과 후의 숫자로 정리했습니다</h2></div>
   <div class="kpg watch" id="diffTable"></div>
 </section>
 
@@ -744,22 +848,22 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
 </section>
 
 <section class="sec" id="search" data-file="검색.diff" data-dir="라이나생명" data-stat="−3|+8" data-msg="예시 코드">
-  <div class="rv"><div class="kick"><p><b>통이미지 랜딩의 마크업 전환</b>라이나생명, 직접 제안하고 주도</p><em>치아보험 랜딩 기준</em></div>
+  <div class="rv"><div class="kick"><p><b>통이미지 랜딩의 마크업 전환</b>라이나생명, 직접 제안하고 주도</p><em>광고 랜딩 기준</em></div>
   <h2>이미지 한 장이던 랜딩을 마크업으로 바꿔,<br class="br"> AI 검색 언급률을 18.2%에서 31.4%로 올렸습니다</h2></div>
   <div class="two">
     <div class="rv">
       <div class="pts">
-        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>작게 검증하고 넓힘.</b>치아보험 한 상품에 먼저 적용해 숫자로 확인한 뒤 간편암, 수술비, 만성질환, 어린이치아로 넓혔습니다.</p></div>
-        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>읽히는 구조로.</b>비교 항목은 dl/dt/dd, 금액은 이미지가 아닌 텍스트, 출처는 cite. FAQ 구조화 데이터(JSON-LD)도 넣었습니다.</p></div>
-        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>속도와 접근성도 같이.</b>통이미지를 걷어 내자 화면이 뜨는 시간과 접근성 점수가 함께 좋아졌습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>작게 검증하고 넓힘.</b>한 상품에 먼저 적용해 숫자로 확인한 뒤 다른 상품 랜딩 4종으로 넓혔습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>읽히는 구조로.</b>비교 항목은 dl/dt/dd, 금액은 이미지가 아닌 텍스트, 출처는 cite. 상품, FAQ, 브레드크럼 구조화 데이터(JSON-LD)도 넣었습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>속도와 접근성도 같이.</b>PC 기준 SEO 점수 83점에서 92점, 접근성 점수 69점에서 80점. 이미지 전송량은 55% 줄고 검색 가능한 텍스트는 36% 늘었습니다.</p></div>
       </div>
       <div class="sub2"><p class="pt">반복되는 과정을 하나의 절차로</p>
       <ol class="flow"><li>시안 확인<small>Figma</small></li><li>마크업<small>원본과 문구 대조</small></li><li>WebP 추출<small>3배 크기</small></li><li>얹어서 검수<small>시안과 나란히</small></li><li>전달<small>넣는 순서 문서</small></li></ol></div>
       <details class="fold"><summary><svg class="ic" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></svg><span class="op">3줄 더 보기</span><span class="cl">접기</span></summary>
       <div class="pts">
-        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>이미지는 WebP로.</b>무거운 PNG, JPG를 찾아 전환을 제안하고 인기 상품 순으로 적용했습니다. 전송량 53~57% 감소, LCP 2.4~3.0초 단축.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>이미지는 WebP로.</b>무거운 PNG, JPG를 찾아 전환을 제안하고 인기 상품 순으로 적용했습니다. 랜딩 5개 실측에서 이미지 용량이 5.3MB에서 1.6MB로 70% 줄었고, 첫 로드 용량은 최대 79% 줄었습니다.</p></div>
         <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>시안과 나란히 확인.</b>섹션 높이 차이를 1~4px까지 맞추고, 시안과 다르게 한 곳은 접근성 기준 같은 이유를 함께 전달합니다.</p></div>
-        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>세 채널에 같이.</b>한 번 만든 마크업을 다이렉트몰, 텔레마케팅몰, 홈페이지 구조에 맞게 옮겨 문구와 화면이 어긋나지 않게 했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>두 채널에 같이.</b>한 번 만든 마크업을 텔레마케팅몰과 홈페이지 구조에 맞게 옮겨 문구와 화면이 어긋나지 않게 했습니다.</p></div>
       </div></details>
     </div>
     <div class="rv d1">
@@ -785,7 +889,7 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
         <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>집계부터 믿을 수 있게.</b>안별 구분값이 상담 DB에서 빠지던 원인 두 가지를 찾아 고쳤습니다.</p></div>
         <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>단정하지 않음.</b>차이가 통계적으로 유의하지 않으면 효과가 있다고 쓰지 않고 추가 검증을 제안합니다.</p></div>
         <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>레퍼런스부터 시안까지.</b>후기를 띄우자는 안건에 다른 보험사와 핀테크 사례를 정리하고, 우리 랜딩에 얹은 시안을 여러 안으로 만들었습니다.</p></div>
-        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>실험 설계도 직접.</b>보험료 간편조회 리뉴얼은 기간을 나눠 비교하는 방식으로 설계하고, 테스트 시작 안내 메일까지 공유했습니다.</p></div>
+        <div><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg><p><b>실험 설계도 직접.</b>모바일 보험료 확인 서비스 리뉴얼은 기간을 나눠 비교하는 방식으로 설계하고, 테스트 시작 안내 메일까지 공유했습니다.</p></div>
       </div></details>
     </div>
     <div class="rv d1">
@@ -822,7 +926,7 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
     <div class="rv d1">
       <div class="term watch" id="term">
         <p><span class="pr">$</span>운영 랜딩 검수 실행</p>
-        <p class="tm">84개, 3개 채널의 PC와 모바일</p>
+        <p class="tm">84개, 채널별 PC와 모바일</p>
         <div class="qgrid" id="qgrid"></div>
         <p class="sum"><span style="color:var(--termok)">정상 <span class="count" data-to="75">75</span></span><span style="color:var(--termng)">확인 필요 <span class="count" data-to="9">9</span></span></p>
         <p class="tm">누락된 리소스 7, 빈 화면 1, 깨진 이미지 1</p>
@@ -837,10 +941,10 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
   <div class="rv"><div class="kick"><p><b>라이나생명 랜딩</b>디지털세일즈팀, 2026.04 ~ 현재</p><em>카드를 누르면 전체 화면과 상세 내용이 열립니다</em></div>
   <h2>운영만 하지 않고,<br class="br"> 랜딩의 기능과 흐름을 직접 제안하고 만들었습니다</h2></div>
   <div class="cards">
-<article class="card pj rv "><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>direct.e-lina.co.kr/emall/P00355</span><a class="go" href="https://direct.e-lina.co.kr/emall/P00355.htm?t=S1_2611_A_01&amp;adtype=WEB_SA&amp;media=TEST&amp;utm_source=S1_2611_A_01&amp;utm_medium=TEST" target="_blank" rel="noopener">열기 ↗</a></div><i class="sp"></i><div class="vp" tabindex="0" role="group" aria-label="첫날부터암보험 PC 랜딩, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_355.jpg" alt="첫날부터암보험 PC 랜딩" loading="lazy" width="936" height="3640"><div class="pk" style="left:10.1%;top:2.5%;width:39%;height:12.1%"><b class="bl">파라미터로 바뀌는 히어로</b></div></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>첫날부터암보험 랜딩</b>PC, 모바일</p><h3>광고 파라미터에 따라 히어로가 바뀌도록 분기했습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>랜딩 하나로 여러 광고 소재에 대응</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>PC와 모바일 랜딩에 같은 방식으로 적용</li></ul><a class="url" href="https://direct.e-lina.co.kr/emall/P00355.htm?t=S1_2611_A_01&amp;adtype=WEB_SA&amp;media=TEST&amp;utm_source=S1_2611_A_01&amp;utm_medium=TEST" target="_blank" rel="noopener">direct.e-lina.co.kr/emall/P00355 ↗</a></article>
-<article class="card pj rv d1"><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>lina.co.kr/nmall/P00421_00</span><a class="go" href="https://lina.co.kr/nmall/P00421_00.htm?t=D1_2609_A_01&amp;adtype=MOBILE_DA&amp;media=TEST&amp;utm_source=D1_2609_A_01&amp;utm_medium=TEST" target="_blank" rel="noopener">열기 ↗</a></div><i class="sp"></i><div class="vp" tabindex="0" role="group" aria-label="새로담는건강보험 PC 랜딩, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_421pc.jpg" alt="새로담는건강보험 PC 랜딩" loading="lazy" width="936" height="3908"><div class="pk" style="left:7.3%;top:80.5%;width:85.4%;height:2.1%"><b class="bl">버튼으로 담기</b></div></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>새로담는건강보험 랜딩</b>PC, 모바일</p><h3>히어로와 상품특징에서 버튼으로 보장을 담는 기능을 넣었습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>고른 보장 플랜을 담아 보험료 확인으로 연결</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>PC와 모바일 신규 퍼블리싱부터 분기처리까지 주도</li></ul><a class="url" href="https://lina.co.kr/nmall/P00421_00.htm?t=D1_2609_A_01&amp;adtype=MOBILE_DA&amp;media=TEST&amp;utm_source=D1_2609_A_01&amp;utm_medium=TEST" target="_blank" rel="noopener">lina.co.kr/nmall/P00421_00 ↗</a></article>
-<article class="card pj rv "><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>direct.e-lina.co.kr/emall/P00197</span><a class="go" href="https://direct.e-lina.co.kr/emall/P00197.htm?t=S1_2611_A_01&amp;adtype=WEB_SA&amp;media=TEST&amp;utm_source=S1_2611_A_01&amp;utm_medium=TEST" target="_blank" rel="noopener">열기 ↗</a></div><i class="sp"></i><div class="vp" tabindex="0" role="group" aria-label="치아보험 PC 랜딩, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_197.jpg" alt="치아보험 PC 랜딩" loading="lazy" width="936" height="3808"><div class="pk" style="left:66.1%;top:3.4%;width:29.6%;height:9.1%"><b class="bl">고정 입력 필드</b></div></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>치아보험 랜딩</b>PC</p><h3>스크롤해도 따라오는 고정 입력 필드를 만들었습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>공용 모듈로 제작</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>나머지 PC 랜딩 전체에 적용 완료</li></ul><a class="url" href="https://direct.e-lina.co.kr/emall/P00197.htm?t=S1_2611_A_01&amp;adtype=WEB_SA&amp;media=TEST&amp;utm_source=S1_2611_A_01&amp;utm_medium=TEST" target="_blank" rel="noopener">direct.e-lina.co.kr/emall/P00197 ↗</a></article>
-<article class="card pj rv d1"><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>m.lina.co.kr/product/easy</span><a class="go" href="https://m.lina.co.kr/product/easy" target="_blank" rel="noopener">열기 ↗</a></div><i class="sp"></i><div class="vp ph" tabindex="0" role="group" aria-label="보험료 간편조회 모바일 랜딩, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_easy.jpg" alt="보험료 간편조회 모바일 랜딩" loading="lazy" width="750" height="1624"></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>보험료 간편조회</b>모바일 신규 랜딩</p><h3>신규 랜딩을 직접 기획하고 A/B 테스트로 검증했습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>필요한 보장만 고르면 보험료를 한 번에 확인하는 흐름</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>기획, 퍼블리싱, 실험까지 담당</li></ul><a class="url" href="https://m.lina.co.kr/product/easy" target="_blank" rel="noopener">m.lina.co.kr/product/easy ↗</a></article>
+<article class="card pj rv "><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>라이나생명 광고 랜딩, PC</span></div><i class="sp"></i><div class="vp" tabindex="0" role="group" aria-label="암보험 PC 랜딩, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_355.jpg" alt="암보험 PC 랜딩" loading="lazy" width="936" height="3640"><div class="pk" style="left:10.1%;top:2.5%;width:39%;height:12.1%"><b class="bl">파라미터로 바뀌는 히어로</b></div></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>암보험 랜딩</b>PC, 모바일</p><h3>광고 파라미터에 따라 히어로가 바뀌도록 분기했습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>랜딩 하나로 여러 광고 소재에 대응</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>PC와 모바일 랜딩에 같은 방식으로 적용</li></ul></article>
+<article class="card pj rv d1"><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>라이나생명 광고 랜딩, PC</span></div><i class="sp"></i><div class="vp" tabindex="0" role="group" aria-label="건강보험 PC 랜딩, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_421pc.jpg" alt="건강보험 PC 랜딩" loading="lazy" width="936" height="3908"><div class="pk" style="left:7.3%;top:80.5%;width:85.4%;height:2.1%"><b class="bl">버튼으로 담기</b></div></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>건강보험 랜딩</b>PC, 모바일</p><h3>히어로와 상품특징에서 버튼으로 보장을 담는 기능을 넣었습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>고른 보장 플랜을 담아 보험료 확인으로 연결</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>PC와 모바일 신규 퍼블리싱부터 분기처리까지 주도</li></ul></article>
+<article class="card pj rv "><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>라이나생명 광고 랜딩, PC</span></div><i class="sp"></i><div class="vp" tabindex="0" role="group" aria-label="치아보험 PC 랜딩, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_197.jpg" alt="치아보험 PC 랜딩" loading="lazy" width="936" height="3808"><div class="pk" style="left:66.1%;top:3.4%;width:29.6%;height:9.1%"><b class="bl">고정 입력 필드</b></div></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>치아보험 랜딩</b>PC</p><h3>스크롤해도 따라오는 고정 입력 필드를 만들었습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>공용 모듈로 제작</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>나머지 PC 랜딩 전체에 적용 완료</li></ul></article>
+<article class="card pj rv d1"><div class="fr watch"><div class="ub"><span class="dots"><i></i><i></i><i></i></span><span>라이나생명 모바일 서비스</span></div><i class="sp"></i><div class="vp ph" tabindex="0" role="group" aria-label="모바일 보험료 확인 서비스, 스크롤해서 볼 수 있습니다"><div class="pg"><img src="img/f_easy.jpg" alt="모바일 보험료 확인 서비스" loading="lazy" width="750" height="1624"></div></div><span class="hint"><svg class="ic" viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="12" rx="3"/><path d="M8 4.6v2.2"/></svg>스크롤</span></div><p class="pn"><b>모바일 보험료 확인 서비스</b>리뉴얼</p><h3>2단계 흐름으로 다시 기획해 전환율을 220% 올렸습니다</h3><ul class="ck"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>필요한 보장만 고르면 보험료를 한 번에 확인하는 흐름</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8"/></svg>기획, 퍼블리싱, 실험까지 담당</li></ul></article>
   </div>
 </section>
 
@@ -910,9 +1014,9 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
   <div class="cv">
     <div class="rv"><h2>경력</h2>
       <div class="git watch">
-        <div class="it"><p class="d">2026.04 ~ 현재</p><p class="n"><b>라이나생명</b>디지털세일즈팀, 웹 퍼블리셔</p><p class="p">보험 상품 페이지와 광고 랜딩 개발, 운영, A/B 테스트</p></div>
+        <div class="it"><p class="d">2026.04 ~ 현재</p><p class="n"><b>라이나생명</b>디지털세일즈팀, 웹 퍼블리셔</p><p class="p">서비스 기획 참여, 디자인, 구현, A/B 테스트</p></div>
         <div class="it br"><p class="d">2025.03 ~ 2026.08</p><p class="n"><b>한양사이버대학교</b>응용소프트웨어공학과, 학사 편입</p><p class="p">일과 병행</p></div>
-        <div class="it"><p class="d">2025.06 ~ 2026.02</p><p class="n"><b>미래피엠피</b>디자인팀, 웹 퍼블리셔</p><p class="p">OB맥주, 한맥, 스텔라 아르투아 등 브랜드 사이트 구축과 운영</p></div>
+        <div class="it"><p class="d">2025.06 ~ 2026.02</p><p class="n"><b>미래피엠피</b>디자인팀, OB맥주 전담 퍼블리셔</p><p class="p">OB맥주, 한맥, 스텔라 아르투아 등 브랜드 사이트 구축과 운영</p></div>
         <div class="it"><p class="d">2023.11 ~ 2025.01</p><p class="n"><b>비디</b>상품개발팀, 웹 퍼블리셔</p><p class="p">사내 DBMS 솔루션 UI, 자사 홈페이지와 기술지원 사이트</p></div>
         <div class="it edu"><p class="d">2023.01 ~ 2023.09</p><p class="n"><b>SBS아카데미컴퓨터아트학원</b>웹 퍼블리싱 및 UI/UX 과정</p></div>
         <div class="it edu"><p class="d">2022.01 ~ 2022.06</p><p class="n"><b>이젠아카데미</b>풀스택 자바(JAVA) 웹개발자 과정</p></div>
@@ -922,7 +1026,9 @@ a.kp:hover{transform:translateY(-3px);background:var(--bg);box-shadow:0 0 0 1.5p
       <dl class="sk">
         <dt>주로 쓰는 것</dt><dd class="tags"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>SCSS</span><span>jQuery</span></dd>
         <dt>챙기는 것</dt><dd class="tags"><span>웹 접근성(KWCAG)</span><span>Lighthouse</span><span>WebP</span><span>반응형</span><span>SEO</span><span>GEO</span><span>AEO</span><span>JSON-LD</span></dd>
-        <dt>도구</dt><dd class="tags"><span>Hackle</span><span>Git</span><span>SourceTree</span><span>Figma</span></dd>
+        <dt>디자인</dt><dd class="tags"><span>Figma</span><span>Photoshop</span><span>Illustrator</span></dd>
+        <dt>AI, 자동화</dt><dd class="tags"><span>AI 코딩 에이전트</span><span>AI 스킬</span><span>Playwright</span></dd>
+        <dt>도구</dt><dd class="tags"><span>Hackle</span><span>Git</span><span>SourceTree</span></dd>
         <dt>써 본 것</dt><dd class="tags"><span>React</span><span>Vue</span><span>PHP</span><span>JSP</span><span>Drupal</span><span>GSAP</span><span>Tailwind CSS</span></dd>
       </dl>
       <div class="contact">
@@ -979,8 +1085,8 @@ $('#listTable .flt').onclick=e=>{const b=e.target.closest('button');if(!b)return
   $$('#listTable .flt button').forEach(x=>x.setAttribute('aria-pressed',x===b));tb.style.opacity=0;
   setTimeout(()=>{tb.querySelectorAll('.prow').forEach(r=>r.hidden=!(k==='전체'||r.dataset.k===k));tb.style.opacity=1},180)};
 
-const D=[["광고심의번호 수정과 확인","7.5시간","22분","랜딩마다 적던 번호를 공통 소스 한 곳으로 분리. 90개 기준","#review-no"],["같은 상품의 광고 랜딩","10개 이상","한 페이지","URL 파라미터로 나누는 구조로 통합","#review-no"],["AI 검색 언급률","18.2%","31.4%","통이미지 랜딩을 마크업으로 전환. 치아보험 기준","#search"],["AI 검색 인용률","19.2%","30.6%","FAQ 구조화 데이터(JSON-LD) 적용","#search"],["모바일 접근성 점수","59점","74점","제목 구조, alt, ARIA, 색상 대비 정비","#search"],["PC 화면이 뜨는 시간(LCP)","4.23초","3.18초","통이미지를 텍스트 마크업으로 교체","#search"],["상품 이미지 형식","PNG, JPG","WebP","전송량 53~57% 감소, LCP 2.4~3.0초 단축","#search"],["운영 페이지 검수","일부만","84개 전부","검수 에이전트를 직접 구성","#qa"],["상담 신청 전환율","기존안","10% 상승","소셜프루프 문구와 숫자 카운팅 제안. 2주 A/B 테스트","#experiment"],["보험료 변동 공지 팝업","전년 동월","전환율 5% 상승","시안 4종을 비교 제안한 뒤 구현",""]];
-const K=[["광고심의번호 수정과 확인","22","분","7.5시간","95% 단축",100,5,"#review-no"],["같은 상품의 광고 랜딩","1","페이지","10개 이상","한 페이지로 통합",100,10,"#review-no"],["AI 검색 언급률","31.4","%","18.2%","+13.2%p",58,100,"#search"],["AI 검색 인용률","30.6","%","19.2%","+11.4%p",63,100,"#search"],["모바일 접근성 점수","74","점","59점","+15점",80,100,"#search"],["PC 화면이 뜨는 시간(LCP)","3.18","초","4.23초","1.05초 단축",100,75,"#search"],["상품 이미지 전송량","WebP","","PNG, JPG","53~57% 감소",100,45,"#search"],["운영 페이지 검수","84","개 전부","일부만","전수 점검",0,100,"#qa"],["상담 신청 전환율","+10","%","기존안","2주 A/B 테스트",91,100,"#experiment"],["보험료 변동 공지 팝업","+5","%","전년 동월","전환율 상승",95,100,""]];
+const D=[["광고심의번호 수정과 확인","7.5시간","22분","랜딩마다 적던 번호를 공통 소스 한 곳으로 분리. 90개 기준","#review-no"],["같은 상품의 광고 랜딩","10개 이상","한 페이지","URL 파라미터로 나누는 구조로 통합","#review-no"],["AI 검색 언급률","18.2%","31.4%","통이미지 랜딩을 마크업으로 전환","#search"],["AI 검색 인용률","19.2%","30.6%","FAQ 구조화 데이터(JSON-LD) 적용","#search"],["SEO 점수 (PC)","83점","92점","시맨틱 마크업과 구조화 데이터","#search"],["접근성 점수 (PC)","69점","80점","제목 구조, alt, ARIA, 색상 대비 정비","#search"],["랜딩 이미지 용량","5.3MB","1.6MB","WebP 전환, 랜딩 5개 실측. 첫 로드 용량 최대 79% 감소","#search"],["운영 페이지 검수","일부만","84개 전부","검수 에이전트를 직접 구성","#qa"],["상담 신청 전환율","기존안","10% 상승","소셜프루프 문구와 숫자 카운팅 제안. 2주 A/B 테스트","#experiment"],["보험료 변동 공지 팝업","전년 동월","전환율 5% 상승","시안 4종을 비교 제안한 뒤 구현",""]];
+const K=[["광고심의번호 수정과 확인","22","분","7.5시간","95% 단축",100,5,"#review-no"],["같은 상품의 광고 랜딩","1","페이지","10개 이상","한 페이지로 통합",100,10,"#review-no"],["AI 검색 언급률","31.4","%","18.2%","+13.2%p",58,100,"#search"],["AI 검색 인용률","30.6","%","19.2%","+11.4%p",63,100,"#search"],["SEO 점수 (PC)","92","점","83점","+9점",83,92,"#search"],["접근성 점수 (PC)","80","점","69점","+11점",69,80,"#search"],["랜딩 이미지 용량","1.6","MB","5.3MB","70% 절감",100,30,"#search"],["운영 페이지 검수","84","개 전부","일부만","전수 점검",0,100,"#qa"],["상담 신청 전환율","+10","%","기존안","2주 A/B 테스트",91,100,"#experiment"],["보험료 변동 공지 팝업","+5","%","전년 동월","전환율 상승",95,100,""]];
 $('#diffTable').innerHTML=K.map(k=>{const tag=k[7]?'a':'div';return `<${tag} class="kp"${k[7]?` href="${k[7]}"`:''}><p class="kl">${k[0]}</p><p class="kv">${k[1]}${k[2]?`<small>${k[2]}</small>`:''}</p><div class="kb" aria-hidden="true">${k[5]?`<i class="b0" style="--w:${k[5]}%"></i>`:''}<i class="b1" style="--w:${k[6]}%"></i></div><p class="kf"><span>전 ${k[3]}</span><em>${k[4]}</em></p></${tag}>`}).join('');
 
 const T=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/ /g,'&nbsp;');
@@ -988,7 +1094,7 @@ const C=[['del','<div class="landing">'],['del','  <img src="landing_full.jpg">'
 let dn=0,an=0;
 $('#codeDiff').innerHTML=C.map(c=>{const no=c[0]==='del'?++dn:++an;const code=c[2]?`&nbsp;&nbsp;<span class="sq">${T(c[1].trim())}</span>`:T(c[1]);
   return `<div class="cl ${c[0]}"${c[0]==='add'?` style="transition-delay:${(an-1)*.12}s"`:''}><u>${no}</u><i>${c[0]==='del'?'−':'+'}</i><code>${code}</code>${c[2]?'<b class="tip"><svg class="ic" viewBox="0 0 16 16"><path d="M8 2.2 14.3 13.4H1.7Z"/><path d="M8 6.6v3.3M8 11.7v.1"/></svg>글자가 하나도 없음</b>':''}</div>`}).join('');
-$('#searchRes').innerHTML=[["AI 검색 언급률","18.2%","31.4%"],["AI 검색 인용률","19.2%","30.6%"],["PC 화면이 뜨는 시간(LCP)","4.23초","3.18초"],["모바일 접근성 점수","59점","74점"]].map(r=>`<div class="res"><p>${r[0]}</p><span class="o"><i>−</i>${r[1]}</span><span class="n"><i>+</i>${r[2]}</span></div>`).join('');
+$('#searchRes').innerHTML=[["AI 검색 언급률","18.2%","31.4%"],["AI 검색 인용률","19.2%","30.6%"],["SEO 점수 (PC)","83점","92점"],["접근성 점수 (PC)","69점","80점"]].map(r=>`<div class="res"><p>${r[0]}</p><span class="o"><i>−</i>${r[1]}</span><span class="n"><i>+</i>${r[2]}</span></div>`).join('');
 
 const flagged=new Set([23,24,25,26,27,28,29,37,71]);
 $('#qgrid').innerHTML=Array.from({length:84},(_,i)=>flagged.has(i+1)?`<span class="ng" style="transition-delay:${i*.018}s">!</span>`:`<span class="ok" style="transition-delay:${i*.018}s">✓</span>`).join('');
@@ -1000,7 +1106,7 @@ $('#envBody').innerHTML=E.map(e=>`<div><b>${e[0]}</b><small>${e[1]}</small><p>${
 
 /* explorer, tabs */
 const S=$$('section.sec');
-const tree=[{f:'README.md',id:'readme'},{f:'소개.md',id:'about'},{d:'라이나생명',em:'2026.04 ~ 현재',k:['fixes','review-no','search','experiment','qa','lina']},{d:'미래피엠피',em:'2025.06 ~ 2026.02',k:['ob','campaigns','brand','list']},{f:'환경.md',id:'env'},{f:'경력.md',id:'career'}];
+const tree=[{f:'README.md',id:'readme'},{f:'소개.md',id:'about'},{d:'라이나생명',em:'2026.04 ~ 현재',k:['renewal','notice','aiwork','fixes','review-no','search','experiment','qa','lina']},{d:'미래피엠피',em:'2025.06 ~ 2026.02',k:['ob','campaigns','brand','list']},{f:'환경.md',id:'env'},{f:'경력.md',id:'career'}];
 const fileOf=id=>$('#'+id).dataset.file, idx=id=>S.findIndex(s=>s.id===id)+1;
 const fold='<svg class="ic" viewBox="0 0 16 16" style="width:12px;height:12px"><path d="M4 6l4 4 4-4"/></svg>';
 let th='<div class="row root">'+fold+'portfolio</div>';
@@ -1087,8 +1193,8 @@ const rul=$('#rul'); const rw=()=>{const w=innerWidth;rul.querySelectorAll('span
 const QA=[
  {k:['ob','오비','맥주','홈페이지'],q:'OB맥주 홈페이지는 뭘 했나요?',a:'신규 구축부터 운영까지 9개 영역 전 페이지를 혼자 맡았습니다. CSS 변수와 SCSS로 공통 규칙을 먼저 정했고, Tablet은 별도 레이아웃으로 설계했습니다. 재오픈과 롤백 없이 런칭했습니다.',
   rel:[['img/ob_top.jpg','OB맥주 홈페이지','ob'],['img/sm_map.jpg','한맥 스무스 마스터','campaigns'],['img/st_top.jpg','스텔라 아르투아','brand']]},
- {k:['랜딩','라이나','보험','히어로','간편조회'],q:'라이나생명에서는 뭘 만들었나요?',a:'광고 랜딩의 기능과 흐름을 직접 제안해 만들었습니다. 파라미터에 따라 히어로가 바뀌는 분기, 보장을 담는 버튼, 스크롤해도 따라오는 고정 입력 필드, 보험료 간편조회 신규 랜딩이 있습니다.',
-  rel:[['img/li_355pc.jpg','첫날부터암보험','lina'],['img/li_197pc.jpg','치아보험','lina'],['img/li_easy.jpg','보험료 간편조회','lina']]},
+ {k:['랜딩','라이나','보험','히어로'],q:'라이나생명에서는 뭘 만들었나요?',a:'광고 랜딩의 기능과 흐름을 직접 제안해 만들었습니다. 파라미터에 따라 히어로가 바뀌는 분기, 보장을 담는 버튼, 스크롤해도 따라오는 고정 입력 필드, 2단계로 다시 기획한 모바일 보험료 확인 서비스가 있습니다.',
+  rel:[['img/li_355pc.jpg','암보험','lina'],['img/li_197pc.jpg','치아보험','lina'],['img/li_easy.jpg','모바일 보험료 확인 서비스','renewal']]},
  {k:['장애','오류','에러','대응','멈','brd'],q:'장애가 나면 어떻게 대응하나요?',a:'먼저 제 작업이 원인인지부터 확인합니다. 상담 DB 전송이 멈췄을 때는 운영 랜딩 전체에서 잘못된 번호가 막히는지 점검해 화면 쪽 원인이 아님을 확인했고, 원인이던 한 건 오류로 전체가 멈추는 구조를 건별 예외 처리로 바꾸자는 요건을 BRD로 정리했습니다.',
   rel:[['','검수.log','qa'],['','심의번호.diff','review-no']]},
  {k:['검수','운영 중','점검','확인'],q:'운영 중인 페이지는 어떻게 검수하나요?',a:'직접 만든 QA 에이전트로 운영 랜딩 84개를 한 번에 돌립니다. 실제 상담 DB가 생기지 않게 조회 외 요청은 모두 막고, 빈 화면, 스크립트 오류, 깨진 이미지, 누락 리소스, 심의필, 잘못된 번호 차단까지 확인합니다.',
@@ -1099,38 +1205,39 @@ const QA=[
  {k:['이메일','메일','email','mail'],q:'이메일 주소가 뭔가요?',a:'qlqlqlrr@kakao.com입니다.',rel:[['','경력.md','career']]},
  {k:['사는','거주','어디 살','어디살','지역','위치','주소'],q:'어디에 사나요?',a:'서울 광진구에 살고 있습니다.',rel:[['','경력.md','career']]},
  {k:['경력','연차','몇 년','몇년','얼마나 일'],q:'경력이 얼마나 되나요?',a:'2년 8개월입니다. 비디에서 1년 3개월, 미래피엠피에서 9개월, 라이나생명에서 8개월째 일하고 있습니다.',rel:[['','경력.md','career']]},
- {k:['지금','현재','회사','재직','하는 일','무슨 일','직장'],q:'지금 어디서 무슨 일을 하나요?',a:'라이나생명 디지털세일즈팀에서 보험 상품 페이지와 광고 랜딩을 개발하고 운영합니다. 다이렉트몰, 텔레마케팅몰, 홈페이지 세 채널을 맡고 있습니다.',rel:[['','요약.diff','fixes'],['','랜딩.html','lina']]},
+ {k:['지금','현재','회사','재직','하는 일','무슨 일','직장'],q:'지금 어디서 무슨 일을 하나요?',a:'라이나생명 디지털세일즈팀에서 보험 상품 페이지와 광고 랜딩을 개발하고 운영합니다. 텔레마케팅몰과 홈페이지 두 채널을 맡고 있습니다.',rel:[['','요약.diff','fixes'],['','랜딩.html','lina']]},
  {k:['미래피엠피','이전 회사','전 회사','전 직장','이전 직장','한맥','스텔라'],q:'이전 회사에서는 뭘 했나요?',a:'미래피엠피에서 OB맥주, 한맥, 스텔라 아르투아, 미켈롭 브랜드 사이트를 구축하고 운영했습니다. 8개월 동안 12건을 만들었고 그중 11건은 퍼블리싱을 혼자 맡았습니다.',rel:[['img/ob_top.jpg','OB맥주 홈페이지','ob'],['','목록.csv','list']]},
  {k:['비디','첫 회사','첫 직장','dbms','솔루션'],q:'첫 회사에서는 뭘 했나요?',a:'비디에서 사내 DBMS 솔루션 UI와 자사 웹사이트를 만들고 유지보수했습니다. 자사 홈페이지 리뉴얼과 기술지원 사이트 신규 제작을 맡았습니다.',rel:[['','경력.md','career']]},
  {k:['학력','학교','대학','전공','졸업','학위'],q:'학력이 어떻게 되나요?',a:'한양사이버대학교 응용소프트웨어공학과에 학사 편입해 일과 병행했습니다. (2025.03 ~ 2026.08)',rel:[['','경력.md','career']]},
  {k:['교육','수료','학원','부트캠프','아카데미','국비'],q:'어떤 교육을 받았나요?',a:'SBS아카데미컴퓨터아트학원 웹 퍼블리싱 및 UI/UX 과정(2023), 이젠아카데미 풀스택 자바 웹개발자 과정(2022)을 수료했습니다.',rel:[['','경력.md','career']]},
- {k:['주력','주로','잘하는 기술','언어','javascript','자바스크립트','html','css','scss'],q:'주로 쓰는 기술이 뭔가요?',a:'JavaScript, HTML5, CSS3, SCSS, jQuery를 주로 씁니다. 써 본 것은 React, Vue, PHP, JSP, Drupal, GSAP, Tailwind CSS입니다.',rel:[['','환경.md','env'],['','경력.md','career']]},
+ {k:['주력','주로','잘하는 기술','언어','javascript','자바스크립트','html','css','scss'],q:'주로 쓰는 기술이 뭔가요?',a:'JavaScript, HTML5, CSS3, SCSS를 주로 쓰고, 디자인은 Figma, Photoshop, Illustrator로 합니다. 써 본 것은 React, Vue, PHP, JSP, Drupal, GSAP, Tailwind CSS입니다.',rel:[['','환경.md','env'],['','경력.md','career']]},
  {k:['react','리액트'],q:'React도 할 수 있나요?',a:'네, 쓸 수 있습니다. 개인 포트폴리오 사이트를 React로 직접 설계하고 구현해 GitHub Pages로 배포했습니다. 실무에서는 JSP와 Vue 환경이 중심이었습니다.',rel:[['','환경.md','env']]},
- {k:['vue','뷰','cms'],q:'Vue는 어디에 썼나요?',a:'라이나생명 홈페이지가 Vue와 CMS 구조입니다. 보험료 간편조회 랜딩은 Vue 화면을 그대로 두고 CMS 영역에서 기능을 붙이도록 개발과 연결 규칙을 정해 만들었습니다.',rel:[['img/li_easy.jpg','보험료 간편조회','lina']]},
- {k:['강점','장점','잘하는','특기','어떤 사람','성격'],q:'강점이 뭔가요?',a:'시키는 일만 하지 않고 운영하다 보이는 문제를 직접 찾아서 개선합니다. 처음 해 보는 일도 안 된다고 하기 전에 먼저 찾아보고 되는 방법을 만듭니다.',rel:[['','소개.md','about'],['','요약.diff','fixes']]},
- {k:['희망','지원','직무','포지션','원하는','하고 싶나','하고 싶은','어떤 일'],q:'어떤 일을 하고 싶나요?',a:'프론트엔드 개발, UI 개발, 웹 퍼블리싱입니다. 사용자가 많은 서비스에서 화면 품질을 숫자로 끌어올리는 일을 하고 싶습니다.',rel:[['','소개.md','about']]},
- {k:['접근성','kwcag','웹표준','웹 표준','aria','스크린리더'],q:'웹 접근성은 어떻게 챙기나요?',a:'KWCAG 기준으로 제목 구조, alt, ARIA, 색상 대비를 정비합니다. 치아보험 랜딩의 모바일 접근성 점수를 59점에서 74점으로 올렸고, 유의사항 글자색은 대비 4.5:1 기준으로 통일했습니다.',rel:[['','검색.diff','search']]},
- {k:['seo','geo','aeo','검색 노출','검색엔진','언급률','인용률','json-ld','구조화'],q:'SEO, GEO, AEO는 뭘 했나요?',a:'통이미지 랜딩을 시맨틱 마크업으로 바꾸고 FAQ 구조화 데이터(JSON-LD)를 넣었습니다. 치아보험 기준 AI 검색 언급률이 18.2%에서 31.4%로, 인용률이 19.2%에서 30.6%로 올랐습니다.',rel:[['','검색.diff','search']]},
- {k:['성능','속도','lcp','lighthouse','webp','최적화','느린'],q:'성능 개선은 뭘 했나요?',a:'통이미지를 텍스트 마크업으로 바꿔 PC LCP를 4.23초에서 3.18초로 줄였습니다. PNG, JPG를 WebP로 바꿔 이미지 전송량도 53~57% 줄였습니다.',rel:[['','검색.diff','search'],['','요약.diff','fixes']]},
+ {k:['vue','뷰','cms'],q:'Vue는 어디에 썼나요?',a:'라이나생명 홈페이지가 Vue와 CMS 구조입니다. 모바일 보험료 확인 서비스는 Vue 연동 규격을 그대로 두고 화면 영역만 교체해, 개발 배포 없이 리뉴얼했습니다.',rel:[['img/li_easy.jpg','모바일 보험료 확인 서비스','renewal']]},
+ {k:['강점','장점','잘하는','특기','어떤 사람','성격'],q:'강점이 뭔가요?',a:'기획, 디자인, 구현, 검증을 끊지 않고 한 흐름으로 합니다. 사용자가 막히는 지점을 찾아 다시 설계하고, 직접 만들고, 숫자로 확인합니다. 처음 해 보는 일도 먼저 찾아보고 되는 방법을 만듭니다.',rel:[['','소개.md','about'],['','보험료확인.diff','renewal']]},
+ {k:['희망','지원','직무','포지션','원하는','하고 싶나','하고 싶은','어떤 일'],q:'어떤 일을 하고 싶나요?',a:'기획, 디자인, 구현, 검증을 한 사람이 끝까지 맡는 Product Design Engineer 같은 일입니다. AI와 함께 빠르게 만들고, 사용자 문제를 숫자로 확인하는 일을 하고 싶습니다.',rel:[['','소개.md','about']]},
+ {k:['접근성','kwcag','웹표준','웹 표준','aria','스크린리더'],q:'웹 접근성은 어떻게 챙기나요?',a:'KWCAG 기준으로 제목 구조, alt, ARIA, 색상 대비를 정비합니다. 통이미지 랜딩을 마크업으로 바꿔 PC 접근성 점수를 69점에서 80점으로 올렸고, 유의사항 글자색은 대비 4.5:1 기준으로 통일했습니다.',rel:[['','검색.diff','search']]},
+ {k:['seo','geo','aeo','검색 노출','검색엔진','언급률','인용률','json-ld','구조화'],q:'SEO, GEO, AEO는 뭘 했나요?',a:'통이미지 랜딩을 시맨틱 마크업으로 바꾸고 상품, FAQ, 브레드크럼 구조화 데이터(JSON-LD)를 넣었습니다. SEO 점수는 83점에서 92점(PC)으로, AI 검색 언급률은 18.2%에서 31.4%로, 인용률이 19.2%에서 30.6%로 올랐습니다.',rel:[['','검색.diff','search']]},
+ {k:['성능','속도','lcp','lighthouse','webp','최적화','느린'],q:'성능 개선은 뭘 했나요?',a:'PNG, JPG를 WebP로 바꿔 이미지 용량을 70% 줄였고, 랜딩 첫 로드 용량은 최대 79% 줄었습니다. 통이미지를 마크업으로 바꾼 랜딩은 이미지 전송량이 55% 줄었습니다.',rel:[['','검색.diff','search'],['','요약.diff','fixes']]},
  {k:['협업','소통','커뮤니케이션','개발팀','대행사','스쿼드','sr'],q:'협업은 어떻게 하나요?',a:'개발팀에는 BRD와 SR로 요건을 정리해 요청하고, 채널별 대행사에는 퍼블리싱 가이드를 만들어 주고 산출물을 검수합니다. 전환율 개선 스쿼드에서는 개선 아이디어를 냅니다.',rel:[['','환경.md','env']]},
  {k:['반응형','모바일','태블릿','tablet','폴더블'],q:'반응형 작업 경험이 있나요?',a:'OB맥주 공식 홈페이지를 PC, Tablet, Mobile 세 구간으로 따로 설계했고 Tablet은 별도 레이아웃으로 정의했습니다. 라이나생명에서는 폴더블과 태블릿의 반응형 이슈를 찾아 고쳤습니다.',rel:[['img/ob_top.jpg','OB맥주 홈페이지','ob']]},
  {k:['개인 프로젝트','사이드','토이','웨딩','flutter','플러터'],q:'개인 프로젝트는 뭐가 있나요?',a:'우리의 웨딩 플래너(Vanilla JS, 드래그 정렬과 localStorage 저장), Focuslet(Flutter 포모도로 타이머), React로 만든 포트폴리오 사이트가 있습니다.',rel:[['','환경.md','env']]},
  {k:['캠페인','이벤트','스무스','미켈롭','리더보드','지도'],q:'캠페인 페이지는 뭘 만들었나요?',a:'한맥 스무스 마스터는 SVG 지도와 지역 선택을 연동했고, 미켈롭 울트라 홀 챌린지는 참여 흐름을 리더보드 UI로 풀었습니다.',rel:[['img/sm_map.jpg','한맥 스무스 마스터','campaigns']]},
- {k:['가장','제일','대표','자랑','기억에 남는','큰 성과','심의번호','심의'],q:'가장 큰 성과는 뭔가요?',a:'광고심의번호 통합 관리입니다. 90곳에 따로 적던 값을 공통 소스 한 곳으로 모아, 7.5시간 걸리던 작업을 22분으로 줄였습니다.',rel:[['','심의번호.diff','review-no']]},
- {k:['도구','툴','figma','피그마','git','깃','협업툴'],q:'어떤 도구를 쓰나요?',a:'Hackle, Git, SourceTree, Figma를 씁니다. 운영 검수와 반복 작업에는 직접 구성한 AI 에이전트를 씁니다.',rel:[['','경력.md','career'],['','검수.log','qa']]},
- {k:['이 사이트','이 페이지','포트폴리오는','어떻게 만들','콘셉트','컨셉','디자인'],q:'이 사이트는 어떤 콘셉트인가요?',a:'코드 편집기 화면이 콘셉트입니다. 왼쪽 탐색기의 파일 하나가 사례 하나이고, 회색은 원래 상태, 보라에서 파랑으로 가는 그라데이션은 고친 뒤를 뜻합니다. Cmd+K로 파일을 찾을 수 있습니다.',rel:[['','소개.md','about']]},
+ {k:['가장','제일','대표','자랑','기억에 남는','큰 성과','심의번호','심의','220','리뉴얼','보험료 확인'],q:'가장 큰 성과는 뭔가요?',a:'모바일 보험료 확인 서비스 리뉴얼입니다. 직접 기획하고 디자인하고 구현해 2단계 흐름으로 바꿨고, 기간 비교 테스트에서 전환율이 220% 올랐습니다. 광고심의번호 통합 관리로 7.5시간 걸리던 작업을 22분으로 줄인 것도 있습니다.',rel:[['','보험료확인.diff','renewal'],['','심의번호.diff','review-no']]},
+ {k:['도구','툴','figma','피그마','git','깃','협업툴'],q:'어떤 도구를 쓰나요?',a:'Figma로 시안, 컴포넌트, 프로토타입을 만들고 Photoshop, Illustrator도 씁니다. Hackle, Git, SourceTree를 쓰고, 제작과 검수에는 AI 코딩 에이전트와 Playwright를 씁니다.',rel:[['','경력.md','career'],['','검수.log','qa']]},
+ {k:['기획','ux','설계','안내 메시지','시안'],q:'기획도 직접 하나요?',a:'네. 모바일 보험료 확인 서비스는 2단계 흐름으로 직접 기획하고 디자인해 전환율을 220% 올렸습니다. 보험료 인상 안내 메시지는 레퍼런스 조사, 형태 4가지 시안, 톤 3회 조정을 거쳐 두 안으로 좁혔습니다.',rel:[['','보험료확인.diff','renewal'],['','안내메시지.md','notice']]},
+ {k:['이 사이트','이 페이지','포트폴리오는','어떻게 만들','콘셉트','컨셉','디자인'],q:'이 사이트는 어떤 콘셉트인가요?',a:'코드 편집기 화면이 콘셉트입니다. 왼쪽 탐색기의 파일 하나가 사례 하나이고, 회색은 원래 상태, 보라에서 파랑으로 가는 그라데이션은 고친 뒤를 뜻합니다. Cmd+K로 파일을 찾을 수 있습니다. 구성과 문구, 검수는 직접 하고 구현은 AI 코딩 에이전트와 함께 했습니다.',rel:[['','소개.md','about']]},
  {k:['개선','고친','고쳤','찾아','성과','숫자'],q:'직접 찾아서 개선한 건 뭐가 있나요?',a:'라이나생명 8개월 동안 7건입니다. 심의번호 관리 7.5시간을 22분으로 줄였고, 통이미지 랜딩을 마크업으로 바꿔 AI 검색 언급률을 18.2%에서 31.4%로 올렸습니다.',
   rel:[['','요약.diff','fixes'],['','심의번호.diff','review-no'],['','검색.diff','search']]},
  {k:['ab','a/b','실험','테스트','핵클','hackle','전환'],q:'A/B 테스트는 어디까지 하나요?',a:'실험 소재 발굴, 생성, 세팅, 화면 제작, QA, 결과 해석까지 맡습니다. 2026년 7월부터 약 40건 진행했고, 제안한 소셜프루프 소재로 전환율이 10% 올랐습니다.',
   rel:[['','실험.json','experiment'],['','요약.diff','fixes']]},
- {k:['ai','에이전트','자동화','검수','qa'],q:'AI는 어떻게 쓰나요?',a:'운영 랜딩 84개를 전수 점검하는 검수 에이전트를 직접 구성했습니다. 시험 입력으로 실제 DB가 생기지 않게 조회 외 요청은 막았습니다. WebP 변환과 신규 페이지 생성도 에이전트로 자동화했습니다.',
-  rel:[['','검수.log','qa'],['','환경.md','env']]},
+ {k:['ai','에이전트','자동화','검수','qa'],q:'AI는 어떻게 쓰나요?',a:'AI 코딩 에이전트로 Figma 시안을 코드로 옮기고, 반복 절차는 AI 스킬로 만들어 재사용합니다. Playwright로 운영 랜딩 84개를 전수 점검하다 나이 계산 오류를 찾아 원인 코드까지 특정했습니다. AI가 만든 결과는 제가 정한 기준으로 검증한 뒤에 씁니다.',
+  rel:[['','AI작업.md','aiwork'],['','검수.log','qa']]},
  {k:['기술 스택','스택','php','jsp','drupal','환경'],q:'어떤 환경에서 일해 봤나요?',a:'주로 JavaScript, HTML5, CSS3, SCSS, jQuery를 씁니다. PHP, Drupal, JSP/SSI 환경에서 일했고, 환경이 바뀔 때마다 그 구조부터 읽고 결과를 냈습니다.',
   rel:[['','환경.md','env'],['','경력.md','career']]},
  {k:['연락','컨택','contact','문의'],q:'연락은 어떻게 하나요?',a:'qlqlqlrr@kakao.com, 010-7159-1823으로 연락 주세요.',rel:[['','경력.md','career']]},
 ];
 const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const FIRST=['이름이 뭔가요?','연락은 어떻게 하나요?','지금 어디서 무슨 일을 하나요?','강점이 뭔가요?'];let so=0;
+const FIRST=['강점이 뭔가요?','가장 큰 성과는 뭔가요?','AI는 어떻게 쓰나요?','연락은 어떻게 하나요?'];let so=0;
 function sugg(skip){const all=QA.map((x,i)=>[x,i]);let pick;if(!skip&&!so){pick=FIRST.map(q=>all.find(([x])=>x.q===q)).filter(Boolean)}else{const rest=all.filter(([x])=>x!==skip);pick=[0,1,2,3].map(j=>rest[(so+j)%rest.length])}so+=4;$('#sugg').innerHTML=pick.map(([x,i])=>`<button type="button" data-i="${i}">${x.q}</button>`).join('')}
 sugg(null);
 let typingT;
@@ -1168,22 +1275,22 @@ $('#scrim').onclick=navClose; $('#tree').addEventListener('click',e=>{if(e.targe
 const LINA_M={'회사':'라이나생명 디지털세일즈팀','기간':'2026.04 ~ 현재','환경':'HTML5, CSS3(SCSS), JavaScript, jQuery, JSP/SSI'};
 const MP_M={'회사':'미래피엠피','기간':'2025.06 ~ 2026.02'};
 const DT={
- 'lina-355':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_355',w:936,h:3640,url:'direct.e-lina.co.kr/emall/P00355',title:'첫날부터암보험 랜딩',cat:'라이나생명, 광고 랜딩',tags:['히어로 분기','PC','모바일'],
+ 'lina-355':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_355',w:936,h:3640,url:'라이나생명 광고 랜딩, PC',title:'암보험 랜딩',cat:'라이나생명, 광고 랜딩',tags:['히어로 분기','PC','모바일'],
   meta:Object.assign({'플랫폼':'PC, 모바일 광고 랜딩','역할':'퍼블리싱, 분기 처리'},LINA_M),
-  ov:['검색 광고로 들어오는 첫날부터암보험 랜딩입니다. 광고 소재마다 랜딩을 따로 만들지 않고, 주소의 파라미터 값에 따라 히어로 영역이 바뀌도록 분기했습니다.'],
+  ov:['검색 광고로 들어오는 암보험 랜딩입니다. 광고 소재마다 랜딩을 따로 만들지 않고, 주소의 파라미터 값에 따라 히어로 영역이 바뀌도록 분기했습니다.'],
   wh:'랜딩 하나로 여러 광고 소재에 대응합니다.',wp:['소재가 늘어도 페이지를 새로 만들지 않고 파라미터 값만 추가','제휴 광고 고지 문구도 partner 파라미터로, 히어로 분기와 충돌 없게','PC와 모바일 랜딩에 같은 방식으로 적용']},
- 'lina-421':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_421pc',w:936,h:3908,url:'lina.co.kr/nmall/P00421_00',title:'새로담는건강보험 랜딩',cat:'라이나생명, 광고 랜딩',tags:['담기 기능','PC','모바일'],
+ 'lina-421':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_421pc',w:936,h:3908,url:'라이나생명 광고 랜딩, PC',title:'건강보험 랜딩',cat:'라이나생명, 광고 랜딩',tags:['담기 기능','PC','모바일'],
   meta:Object.assign({'플랫폼':'PC, 모바일 광고 랜딩','역할':'신규 퍼블리싱, 분기 처리'},LINA_M),
-  ov:['디스플레이 광고로 들어오는 새로담는건강보험 랜딩입니다. 히어로와 상품특징 영역에 버튼을 두고, 보고 있는 보장을 바로 담을 수 있게 했습니다.'],
+  ov:['디스플레이 광고로 들어오는 건강보험 랜딩입니다. 히어로와 상품특징 영역에 버튼을 두고, 보고 있는 보장을 바로 담을 수 있게 했습니다.'],
   wh:'읽다가 바로 담을 수 있게 했습니다.',wp:['PC와 모바일 화면을 새로 퍼블리싱하고 분기처리까지 주도','고른 보장 플랜은 보험료 확인으로 연결']},
- 'lina-197':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_197',w:936,h:3808,url:'direct.e-lina.co.kr/emall/P00197',title:'치아보험 랜딩',cat:'라이나생명, 광고 랜딩',tags:['고정 입력 필드','PC','공용 모듈'],
+ 'lina-197':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_197',w:936,h:3808,url:'라이나생명 광고 랜딩, PC',title:'치아보험 랜딩',cat:'라이나생명, 광고 랜딩',tags:['고정 입력 필드','PC','공용 모듈'],
   meta:Object.assign({'플랫폼':'PC 광고 랜딩','역할':'퍼블리싱, 공용 모듈 제작'},LINA_M),
   ov:['검색 광고로 들어오는 치아보험 PC 랜딩입니다. 페이지를 내려도 보험료 확인 입력 필드가 따라오도록 만들었습니다.'],
-  wh:'한 번 만들어 PC 랜딩 전체에 썼습니다.',wp:['스크롤하면 화면 가운데를 따라오고, 상품특징이 끝나면 멈춤','번호 형식, 자동 포커스, 보험료 계산 후 흐름은 기존 동작 그대로','본문을 724px 안에서 다시 배치해 입력 필드와 겹치지 않게','나머지 PC 랜딩 전체에 적용, 수술비, 만성질환, 어린이치아에도 이식']},
- 'lina-easy':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_easy',w:750,h:1624,ph:1,url:'m.lina.co.kr/product/easy',title:'보험료 간편조회',cat:'라이나생명, 모바일 신규 랜딩',tags:['신규 랜딩 기획','A/B 테스트','모바일'],
+  wh:'한 번 만들어 PC 랜딩 전체에 썼습니다.',wp:['스크롤하면 화면 가운데를 따라오고, 상품특징이 끝나면 멈춤','번호 형식, 자동 포커스, 보험료 계산 후 흐름은 기존 동작 그대로','본문을 724px 안에서 다시 배치해 입력 필드와 겹치지 않게','나머지 PC 랜딩 전체와 다른 상품 랜딩에도 이식']},
+ 'lina-easy':{sec:'lina',dir:'라이나생명',file:'랜딩.html',img:'f_easy',w:750,h:1624,ph:1,url:'라이나생명 모바일 서비스',title:'모바일 보험료 확인 서비스',cat:'라이나생명, 모바일 신규 랜딩',tags:['신규 랜딩 기획','A/B 테스트','모바일'],
   meta:Object.assign({'플랫폼':'모바일 웹','역할':'기획, 퍼블리싱, 실험'},LINA_M),
   ov:['필요한 보장만 고르면 보험료를 한 번에 알려 주는 모바일 랜딩입니다. 신규 랜딩으로 직접 기획했습니다.'],
-  wh:'기획한 안을 A/B 테스트로 검증했습니다.',wp:['보장 고르기와 보험료 확인, 두 단계로 나눈 흐름','Vue 화면은 그대로 두고 CMS 영역에 기능을 붙이도록 개발과 규칙 정리','생년월일 6자리, 휴대폰 뒤 8자리만 받아 입력 부담 축소','빈 칸은 첫 클릭에 이동만, 다시 누르면 안내','특정 기기에서 결과가 안 뜨는 문제를 재현해 원인을 찾고 임시 조치','기간을 나눠 비교하는 방식으로 A/B 테스트 설계']},
+  wh:'기획한 안을 기간 비교 테스트로 검증해 전환율 220% 상승을 확인했습니다.',wp:['보장 고르기와 보험료 확인, 두 단계로 나눈 흐름','Vue 화면은 그대로 두고 CMS 영역에 기능을 붙이도록 개발과 규칙 정리','생년월일 6자리, 휴대폰 뒤 8자리만 받아 입력 부담 축소','빈 칸은 첫 클릭에 이동만, 다시 누르면 안내','특정 기기에서 결과가 안 뜨는 문제를 재현해 원인을 찾고 임시 조치','기간을 나눠 비교하는 방식으로 A/B 테스트 설계']},
  'ob':{sec:'ob',dir:'미래피엠피',file:'ob맥주.html',img:'f_ob',w:1100,h:2332,url:'ob.co.kr',title:'OB맥주 공식 홈페이지',cat:'미래피엠피, 브랜드 사이트',tags:['신규 구축','3단 반응형','국문, 영문'],
   meta:Object.assign({'플랫폼':'반응형 웹','역할':'퍼블리싱 100%','클라이언트':'OB맥주','환경':'HTML5, SCSS, JavaScript, PHP'},MP_M),
   ov:['OB맥주 공식 홈페이지의 신규 구축과 운영입니다. 기업소개, Sustainability, 역사관, 브랜드, 인재채용 등 9개 영역 전 페이지를 혼자 맡았습니다.','재오픈과 롤백 없이 런칭했습니다.'],
